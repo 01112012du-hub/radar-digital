@@ -40,3 +40,10 @@ As tecnologias serão avaliadas antes da implementação.
 
 ### 8. Próxima etapa
 Validar o planejamento e definir o primeiro MVP antes de começar a programação.
+### 9. Região do projeto piloto
+
+A primeira fase de testes do Radar Digital será realizada em **Paranaguá, Paraná**.
+
+O objetivo é validar a busca de empresas, a identificação da presença digital e a classificação de oportunidades comerciais nessa cidade.
+
+Após os testes, o projeto poderá ser expandido para outras cidades do Paraná.
